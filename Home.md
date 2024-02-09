@@ -24,7 +24,7 @@ Here is a table sample
 
 <div align="center">
 <a href="https://www.youtube.com/watch?v=4kRzwJXaeIM">
-<img src="https://img.youtube.com/vi/4kRzwJXaeIM/o.jpg" width="100%;">
+<img src="https://i.ytimg.com/vi/4kRzwJXaeIM/hqdefault_live.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBRUZUy1xQngfztM8NrsmBySpLGDQ" width="80%;">
 </a>
 </div>
 
