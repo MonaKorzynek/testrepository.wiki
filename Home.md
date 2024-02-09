@@ -1,7 +1,7 @@
 # Table of contents
 
 1. [Thing number one] (#header-1)
-2. [Thing number two] (
+2. [Thing number two] (#would-you-like-some-tea-sir)
 
 
 # Header 1
