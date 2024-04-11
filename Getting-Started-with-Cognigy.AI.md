@@ -11,7 +11,7 @@ This guide will help you navigate the dashboard and create your first virtual ag
 1. [Navigating the main dashboard](https://github.com/MonaKorzynek/testrepository/wiki/Getting-Started-with-Cognigy.AI#1-navigating-the-main-dashboard)
 2. [Creating your first virtual agent](https://github.com/MonaKorzynek/testrepository/wiki/Getting-Started-with-Cognigy.AI#2-creating-your-first-virtual-agent)
 3. [Designing and editing a conversation flow](https://github.com/MonaKorzynek/testrepository/wiki/Getting-Started-with-Cognigy.AI#3-designing-and-editing-a-conversation-flow)
-4. Chatting with your virtual agent
+4. [Chatting with your virtual agent](https://github.com/MonaKorzynek/testrepository/wiki/Getting-Started-with-Cognigy.AI#4-chatting-with-your-virtual-agent)
 5. Deploying your virtual agent
 
 ## 1. Navigating the main dashboard
