@@ -1,6 +1,6 @@
 # Getting Started with Cognigy.AI
 
-**Cognigy.AI** is a virtual agent that helps you manage day-to-day customer interactions. It may support their bookings, orders, or be the first point of contact in technical support. The built-in features of our virtual agent make integration and deployment a fast and effortless experience. 
+**Cognigy.AI** is a virtual agent that helps you manage day-to-day user interactions. It may support their bookings, orders, or be the first point of contact in technical support. The built-in features of our virtual agent make integration and deployment a fast and effortless experience. 
 
 This guide will help you navigate the dashboard and create your first virtual agent.
 
@@ -12,7 +12,7 @@ This guide will help you navigate the dashboard and create your first virtual ag
 2. [Creating your first virtual agent](https://github.com/MonaKorzynek/testrepository/wiki/Getting-Started-with-Cognigy.AI#2-creating-your-first-virtual-agent)
 3. [Designing and editing a conversation flow](https://github.com/MonaKorzynek/testrepository/wiki/Getting-Started-with-Cognigy.AI#3-designing-and-editing-a-conversation-flow)
 4. [Chatting with your virtual agent](https://github.com/MonaKorzynek/testrepository/wiki/Getting-Started-with-Cognigy.AI#4-chatting-with-your-virtual-agent)
-5. Deploying your virtual agent
+5. [Deploying your virtual agent](https://github.com/MonaKorzynek/testrepository/wiki/Getting-Started-with-Cognigy.AI#5-deploying-your-virtual-agent)
 
 ## 1. Navigating the main dashboard
 
@@ -40,9 +40,7 @@ Log into your Cognigy account. The main dashboard is divided into 3 parts:
 
 ## 2. Creating your first virtual agent.
 
-1. Click on **+ Create Agent** blue button on the top left. 
-
-![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/557e4a03-259c-4e6e-a843-cd7d3855ce64)
+1. Click on the **Create Agent** blue button on the top left. 
 
 2. Select the preferred name and which language should it understand (NLU stands for **Natural Language Understanding**). You can also select a color associated with your agent.
 
@@ -54,7 +52,7 @@ Log into your Cognigy account. The main dashboard is divided into 3 parts:
 
 ![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/5594386c-c742-4f13-9f5d-8f53523caf80)
 
-5. Select **channels** for your virtual agent. Here you can decide how the agent will interact with your customers.
+5. Select **channels** or **Endpoints** for your virtual agent. Here you can decide how the agent will interact with your customers.
 
 You can choose between classic web chat functions, bot integration with major communicators such as MS Teams or Slack, or audio-based assistants like Alexa.
 
@@ -78,17 +76,13 @@ Before deploying your agent, you should design a conversation flow for it to fol
 
 In the menu on the left, click on **Build > Flows**.
 
-![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/7effb249-6774-4da8-a5bf-c6a5e1664c75)
-
 Then, create a new flow by clicking the **+ New Flow** button.
-
-![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/fd0f5873-467f-47a0-890c-d52cbfc50d80)
 
 Give a name to your new flow and click on **Create.**
 
 ![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/b8e53130-94ce-4a1a-8c25-8203cd3a10ff)
  
-The flow contains two nodes - a start, and an end - with a plus in the middle. Clicking on the plus icon will add a new conversation node.
+The flow contains two nodes - a start and an end - with a plus in the middle. Clicking on the plus icon will add a new conversation node.
 
 The pop-up menu allows you to choose from multiple different functions. The agent can simply introduce itself, answer a question or perform complex logical operations, analyze or make changes to the customer's account.
 
@@ -98,7 +92,7 @@ Click on "Say" and type in what your agent needs to say.
 
 ![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/162ba59a-2087-404b-ab2e-626032d20a88)
 
-By right-clicking you can delete, copy, cut, paste or disable a nod or set entry points and add comments.
+By right-clicking you can delete, copy, cut, paste or disable a node or set entry points and add comments.
 
 ## 4. Chatting with your virtual agent.
 
@@ -118,19 +112,19 @@ Once your agent is set up, you need to release it for your customers to use. For
 
 > For more information on Endpoints, click [here.](https://docs.cognigy.com/ai/endpoints/overview/?_gl=1*1io61x6*_ga*MTE4Mjg1MTU3MS4xNzEyODIyNDcz*_ga_VVVD0H4SMG*MTcxMjgzMzIyOC4zLjEuMTcxMjgzNDY2Mi4wLjAuMA..)
 
-To do that, go to left menu, click Deploy > Endpoint and create a new Endpoint.
+To do that, go to left menu, click **Deploy > Endpoint** and create a new Endpoint.
 
 Choose the software you want to use, name it, and choose the appropriate flow of conversation.
 
-This example uses Webchat as the most basic and easiest to embed into your website or app by simply copy-pasting the HTML code.
+This example uses Webchat as the easiest to embed into your website or app, by simply copy-pasting the HTML code.
 
 ![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/ecca803b-7de4-4890-afdf-b3deb052cf2b)
 
-Once you opened up your Endpoint, you can check how it works from the user's perspective.
+Once you opened your **Endpoint**, you can check how it works from the user's perspective.
 
 ![image](https://github.com/MonaKorzynek/testrepository/blob/main/ezgif-3-0d07b462de.gif)
 
-**You are done!**
+**You are ready!**
 
 
 
