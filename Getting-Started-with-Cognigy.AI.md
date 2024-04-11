@@ -21,7 +21,7 @@ Log into your Cognigy account. The main dashboard is divided into 3 parts:
     <ul>
       <li><b>Help</b> lets you search for the appropriate term in our help center.</li>
       <li><b>Product Journey</b> guides you in creating your virtual agent in the form of an easy, interactive step-by-step tutorial.</li>
-      <li><b>User Menu</b> allows you control everything about your account data, as well as provides access to the Live Agent function.</li>
+      <li><b>User Menu</b> allows you to control everything about your account data, as well as provides access to the Live Agent function.</li>
     </ul>
   </li>
   <li>The main menu provides you with links to our newest articles as well as additional getting started articles and Cognigy Academy.</li>
@@ -29,3 +29,12 @@ Log into your Cognigy account. The main dashboard is divided into 3 parts:
 </ul>
 
 ## 2. Creating your first virtual agent.
+
+1. Click on **+ Create Agent** blue button on the top left. 
+
+![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/557e4a03-259c-4e6e-a843-cd7d3855ce64)
+
+2. Select the preferred name and which language should it understand (NLU stands for Natural Language Understanding). You can also select a color associated with your agent.
+3. Select the template for your virtual agent. Our predefined selection of templates makes it easier to choose one that's aligned to your company structure. Otherwise, you can leave it blank. 
+4. Optionally, you can set up your live agent. For more information on how to do that, go to [Create an Agent with Live Agent Flow.](https://docs.cognigy.com/ai/resources/agents/agents/#create-an-agent)
+
