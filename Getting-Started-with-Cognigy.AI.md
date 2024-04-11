@@ -128,7 +128,7 @@ This example uses Webchat as the most basic and easiest to embed into your websi
 
 Once you opened up your Endpoint, you can check how it works from the user's perspective.
 
-
+![image](https://github.com/MonaKorzynek/testrepository/blob/main/ezgif-3-0d07b462de.gif)
 
 **You are done!**
 
