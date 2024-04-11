@@ -6,7 +6,7 @@ This guide will help you navigate the dashboard and create your first virtual ag
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=uF-92jQP68c&ab">
-<img src="https://img.youtube.com/vi/uF-92jQP68c&ab/0.jpg" style="width:100%">
+<img src="![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/91fdefd4-966b-46e2-b8dd-503242149b48)" style="width:100%">
 </a>
 </div>
 
