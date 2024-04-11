@@ -118,3 +118,19 @@ Once your agent is set up, you need to release it for your customers to use. For
 
 > For more information on Endpoints, click [here.](https://docs.cognigy.com/ai/endpoints/overview/?_gl=1*1io61x6*_ga*MTE4Mjg1MTU3MS4xNzEyODIyNDcz*_ga_VVVD0H4SMG*MTcxMjgzMzIyOC4zLjEuMTcxMjgzNDY2Mi4wLjAuMA..)
 
+To do that, go to left menu, click Deploy > Endpoint and create a new Endpoint.
+
+Choose the software you want to use, name it, and choose the appropriate flow of conversation.
+
+This example uses Webchat as the most basic and easiest to embed into your website or app by simply copy-pasting the HTML code.
+
+![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/ecca803b-7de4-4890-afdf-b3deb052cf2b)
+
+Once you opened up your Endpoint, you can check how it works from the user's perspective.
+
+
+
+**You are done!**
+
+
+
