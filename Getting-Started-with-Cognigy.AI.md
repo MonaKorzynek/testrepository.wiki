@@ -1,12 +1,12 @@
 # Welcome to Cognigy.AI
 
-**Cognigy.AI** is a virtual agent that will help you manage day-to-day customer interactions. It may support their bookings, orders, or be the first point of contact in technical support. The built-in features of our virtual agent will make integration and deployment a fast and effortless experience. 
+**Cognigy.AI** is a virtual agent that will help you manage day-to-day customer interactions. It may support their bookings, orders, or be the first point of contact in technical support. The built-in features of our virtual agent make integration and deployment a fast and effortless experience. 
 
 This guide will help you navigate the dashboard and create your first virtual agent.
 
 ## Table of contents
 
-1. Navigating the main dashboard
+1. [Navigating the main dashboard](https://github.com/MonaKorzynek/testrepository/wiki/Getting-Started-with-Cognigy.AI#1-navigating-the-main-dashboard)
 2. Creating your first virtual agent
 3. Designing a flow and adding a message
 4. Chatting with your virtual agent
@@ -25,6 +25,7 @@ Log into your Cognigy account. The main dashboard is divided into 3 parts:
     </ul>
   </li>
   <li>The main menu provides you with links to our newest articles as well as additional getting started articles and Cognigy Academy.</li>
-  <li>The left vertical menu will list all your future virtual agents. There you will find the blue button <b>+ Create Agent</b></li>
+  <li>The left vertical menu will list all your future virtual agents. There you will find the blue button <b>+ Create Agent</b>.</li>
 </ul>
 
+## 2. Creating your first virtual agent.
