@@ -27,7 +27,7 @@ Log into your Cognigy account. The main dashboard is divided into 3 parts:
     </ul>
   </li>
   <li>The main menu provides you with links to our newest articles as well as additional getting started articles and Cognigy Academy.</li>
-  <li>The left vertical menu will list all your future virtual agents. There you will find the blue button <b>+ Create Agent</b>.</li>
+  <li>The left vertical menu will list all your future virtual agents.</li>
 </ul>
 
 >*Click on the image for a short video*
