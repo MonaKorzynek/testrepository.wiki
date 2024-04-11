@@ -84,7 +84,7 @@ Give a name to your new flow and click on **Create.**
  
 The flow contains two nodes - a start and an end - with a plus in the middle. Clicking on the plus icon will add a new conversation node.
 
-The pop-up menu allows you to choose from multiple different functions. The agent can simply introduce itself, answer a question or perform complex logical operations, analyze or make changes to the customer's account.
+The pop-up menu allows you to choose from multiple different functions. The agent can simply introduce itself, answer a question or perform complex logical operations, analyze data or make changes to the user's account.
 
 ![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/325de7fa-c8ec-4cad-809d-0be95a512a28)
 
