@@ -5,8 +5,8 @@
 This guide will help you navigate the dashboard and create your first virtual agent.
 
 <div align="left">
-<a href="https://youtu.be/uF-92jQP68c?si=fRwmrT_a7spInBcU">
-<img src="https://img.youtube.com/vi/fRwmrT_a7spInBcU/0.jpg" style="width:100%">
+<a href="https://www.youtube.com/watch?v=uF-92jQP68c&ab">
+<img src="https://img.youtube.com/vi/uF-92jQP68c&ab/0.jpg" style="width:100%">
 </a>
 </div>
 
