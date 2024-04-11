@@ -22,11 +22,11 @@ Log into your Cognigy account. The main dashboard is divided into 3 parts:
   <li>The top menu with three icons: <b>Help, Product Journeys</b> and <b>User Menu</b>.</li>
     <ul>
       <li><b>Help</b> lets you search for the appropriate term in our help center.</li>
-      <li><b>Product Journey</b> guides you in creating your virtual agent in the form of an easy, interactive step-by-step tutorial.</li>
-      <li><b>User Menu</b> allows you to control everything about your account data, as well as provides access to the Live Agent function.</li>
+      <li><b>Product Journey</b> guides you in creating your virtual agent through an easy, interactive step-by-step tutorial.</li>
+      <li><b>User Menu</b> allows you to control everything about your account data and provides access to the Live Agent function.</li>
     </ul>
   </li>
-  <li>The main menu provides you with links to our newest articles as well as additional getting started articles and Cognigy Academy.</li>
+  <li>The main menu provides links to our newest articles, as well as the Getting Started section and Cognigy Academy.</li>
   <li>The left vertical menu will list all your future virtual agents.</li>
 </ul>
 
@@ -54,7 +54,7 @@ Log into your Cognigy account. The main dashboard is divided into 3 parts:
 
 5. Select **channels** or **Endpoints** for your virtual agent. Here you can decide how the agent will interact with your customers.
 
-You can choose between classic web chat functions, bot integration with major communicators such as MS Teams or Slack, or audio-based assistants like Alexa.
+You can choose between classic web chat functions, bot integration with major communicators such as MS Teams or Slack, or voice-based assistants like Alexa.
 
 ![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/40d096d1-17b8-4fbb-a984-e27c4c123cd0)
 
