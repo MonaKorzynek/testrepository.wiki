@@ -4,6 +4,13 @@
 
 This guide will help you navigate the dashboard and create your first virtual agent.
 
+<div align="left">
+<a href="https://youtu.be/uF-92jQP68c?si=fRwmrT_a7spInBcU">
+<img src="https://img.youtube.com/vi/fRwmrT_a7spInBcU/0.jpg" style="width:100%">
+</a>
+</div>
+
+
 ## Table of contents
 
 1. [Navigating the main dashboard](https://github.com/MonaKorzynek/testrepository/wiki/Getting-Started-with-Cognigy.AI#1-navigating-the-main-dashboard)
