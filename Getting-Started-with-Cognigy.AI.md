@@ -8,8 +8,8 @@ This guide will help you navigate the dashboard and create your first virtual ag
 ## Table of contents
 
 1. [Navigating the main dashboard](https://github.com/MonaKorzynek/testrepository/wiki/Getting-Started-with-Cognigy.AI#1-navigating-the-main-dashboard)
-2. Creating your first virtual agent
-3. Designing a flow and adding a message
+2. [Creating your first virtual agent](https://github.com/MonaKorzynek/testrepository/wiki/Getting-Started-with-Cognigy.AI#2-creating-your-first-virtual-agent)
+3. Designing and editing a conversation flow
 4. Chatting with your virtual agent
 5. Deploying your virtual agent
 
@@ -67,6 +67,36 @@ You can choose between classic web chat functions, bot integration with major co
 
 ![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/cdc2ee44-6f24-4241-ba9b-7911455a5def)
 
+## 3. Designing and editing a conversation flow
 
+Clicking on **Go To Agent** will open up the **Agent Dashboard**. Here, both the top and the side menus are expanded. The top menu has the icons "task" "search" and "chat with your agent" added. The side menu consists of many editing options to build, test, tweak, manage and deploy your agent. The main menu now shows you the statistics, or insights, of your virtual agent's interactions. It also has some project management tools, like project members or a changes list.
+
+![Bez-nazwy-1](https://github.com/MonaKorzynek/testrepository/assets/159557172/15e6a452-4052-4de5-9039-4964b552726d)
+
+Before deploying your agent, you should design a conversation flow for it to follow. If you used a template in the **Solution Accelerator**, some default conversation flows are already uploaded. 
+
+In the menu on the left, click on **Build > Flows**.
+
+![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/7effb249-6774-4da8-a5bf-c6a5e1664c75)
+
+Then, create a new flow by clicking the **+ New Flow** button.
+
+![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/fd0f5873-467f-47a0-890c-d52cbfc50d80)
+
+Give a name to your new flow and click on **Create.**
+
+![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/b8e53130-94ce-4a1a-8c25-8203cd3a10ff)
+ 
+The flow contains two nodes - a start, and an end - with a plus in the middle. Clicking on the plus icon will add a new conversation node.
+
+The pop-up menu allows you to choose from multiple different functions. The agent can simply introduce itself, answer a question or perform complex logical operations, analyze or make changes to the customer's account.
+
+![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/325de7fa-c8ec-4cad-809d-0be95a512a28)
+
+Click on "Say" and type in what your agent needs to say.
+
+![image](https://github.com/MonaKorzynek/testrepository/assets/159557172/162ba59a-2087-404b-ab2e-626032d20a88)
+
+By right-clicking you can delete, copy, cut, paste or disable a nod or set entry points and add comments.
 
 
